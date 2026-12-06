@@ -1,0 +1,178 @@
+/* AAPC: one stylesheet for the whole site. Colors come from the logo (celeste and sun yellow). */
+
+:root {
+	--celeste: #4a86d9;
+	--celeste-dark: #2f66b3;
+	--celeste-light: #eaf2fd;
+	--sol: #f6c945;
+	--text: #1d2330;
+	--muted: #5b6474;
+	--border: #e3e7ee;
+	--bg: #ffffff;
+	--bg-soft: #f6f8fb;
+	--radius: 10px;
+	--wrap: 1080px;
+	--font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+	margin: 0;
+	font-family: var(--font);
+	font-size: 17px;
+	line-height: 1.6;
+	color: var(--text);
+	background: var(--bg);
+	-webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; }
+a { color: var(--celeste-dark); }
+a:hover { color: var(--celeste); }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+/* ---------- Header ---------- */
+
+.site-header {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	background: rgba(255, 255, 255, 0.95);
+	backdrop-filter: blur(6px);
+	border-bottom: 1px solid var(--border);
+}
+.header-inner { display: flex; align-items: center; gap: 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 15px; line-height: 1.2; max-width: 300px; }
+.brand img { flex-shrink: 0; }
+.nav { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+.nav a, .nav summary {
+	color: var(--text);
+	text-decoration: none;
+	font-size: 15px;
+	font-weight: 500;
+	padding: 8px 12px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+.nav a:hover, .nav summary:hover, .nav a[aria-current] { background: var(--celeste-light); color: var(--celeste-dark); }
+.submenu { position: relative; }
+.submenu summary { list-style: none; }
+.submenu summary::-webkit-details-marker { display: none; }
+.submenu summary::after { content: " ▾"; font-size: 12px; }
+.submenu-items {
+	position: absolute;
+	right: 0;
+	top: calc(100% + 6px);
+	min-width: 180px;
+	background: #fff;
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	box-shadow: 0 8px 24px rgba(20, 30, 50, 0.08);
+	padding: 6px;
+	display: flex;
+	flex-direction: column;
+}
+.menu-toggle, .menu-button { display: none; }
+
+@media (max-width: 820px) {
+	.brand span { font-size: 14px; }
+	.menu-button { display: block; margin-left: auto; font-size: 26px; cursor: pointer; padding: 4px 8px; }
+	.nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--border); flex-direction: column; align-items: stretch; padding: 8px 16px 16px; }
+	.menu-toggle:checked ~ .nav { display: flex; }
+	.submenu-items { position: static; box-shadow: none; border: none; padding: 0 0 0 12px; }
+}
+
+/* ---------- Content ---------- */
+
+.content { padding-top: 40px; padding-bottom: 72px; }
+.page-title { font-size: clamp(30px, 4vw, 42px); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 32px; }
+
+.content h1, .content h2, .content h3, .content h4 { line-height: 1.25; letter-spacing: -0.01em; }
+.content h2 { font-size: 28px; margin: 2em 0 0.6em; }
+.content h3 { font-size: 22px; margin: 1.6em 0 0.5em; }
+.content h4 { font-size: 18px; margin: 1.4em 0 0.4em; }
+.content p, .content ul, .content ol { margin: 0 0 1em; }
+.content li { margin-bottom: 0.3em; }
+.content hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+.center { text-align: center; }
+.center > img, figure.center img { margin-left: auto; margin-right: auto; }
+
+figure { margin: 28px 0; }
+figure img { display: block; border-radius: var(--radius); }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; text-align: center; }
+.content > p > img { display: block; margin: 28px auto; border-radius: var(--radius); }
+
+/* Buttons */
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+.buttons.center { justify-content: center; }
+.btn, .file a:last-child {
+	display: inline-block;
+	background: var(--celeste);
+	color: #fff !important;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 15px;
+	padding: 10px 18px;
+	border-radius: 999px;
+	transition: background 0.15s;
+}
+.btn:hover, .file a:last-child:hover { background: var(--celeste-dark); }
+.file { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 16px 0; }
+
+/* Columns */
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; align-items: center; margin: 40px 0; text-align: left; }
+.cols > div > :first-child { margin-top: 0; }
+
+/* Cover (hero with background photo) */
+.cover {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 380px;
+	padding: 56px 32px;
+	margin: 0 0 40px;
+	border-radius: 16px;
+	overflow: hidden;
+	color: #fff;
+	isolation: isolate;
+}
+.cover .cover-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; border-radius: 0; }
+.cover::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 30, 60, 0.55), rgba(15, 30, 60, 0.75)); z-index: -1; }
+.cover h1, .cover h2 { color: #fff; margin-top: 0; }
+.cover h1 { font-size: clamp(28px, 4vw, 44px); }
+.cover a:not(.btn) { color: #fff; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 24px 0; }
+figure:has(> table) { overflow-x: auto; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+thead th, tr:first-child th { background: var(--bg-soft); font-weight: 600; }
+tbody tr:hover { background: var(--bg-soft); }
+
+/* Collapsible blocks (ediciones anteriores) */
+details { border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 16px; margin: 12px 0; }
+details > summary { cursor: pointer; font-weight: 600; }
+details[open] > summary { margin-bottom: 12px; }
+.nav details { border: none; padding: 0; margin: 0; }
+.nav details[open] > summary { margin-bottom: 0; }
+
+/* ---------- Footer ---------- */
+
+.site-footer { background: var(--bg-soft); border-top: 1px solid var(--border); padding: 36px 0; font-size: 15px; color: var(--muted); }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.footer-inner nav { display: flex; gap: 18px; }
+.site-footer a { color: var(--muted); }
+
+/* Long emails/URLs and wide children must not push the page wider than the phone screen. */
+.content { overflow-wrap: anywhere; }
+.cols > * { min-width: 0; }
+.btn { max-width: 100%; }
+
+/* Small image grids (sponsor logos, a few photos). Big photo galleries live in Google Photos. */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 28px 0; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; }

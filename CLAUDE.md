@@ -1,0 +1,63 @@
+# Sitio de la AAPC (Eleventy)
+
+Sitio estático. Todo el contenido está en `src/` como Markdown. Lo editamos con Claude Code y git: cada cambio va en un commit, idealmente en una PR.
+
+## Estructura
+
+```
+src/
+  index.md                 Home
+  tap/2026.md              Torneo Argentino de Programación, edición actual  -> /tap/
+  tap/2025.md, 2024.md     Ediciones anteriores                              -> /tap-2025/, /tap-2024/
+  tap/resultados-AAAA.md   Resultados de cada año                            -> /resultados-tap-AAAA/
+  tc/2026.md               Training Camp Argentina, edición actual           -> /tc/
+  tc/2025.md, 2024.md      Ediciones anteriores                              -> /tc-2025/, /tc-2024/
+  *.md                     Páginas sueltas (institucional, socios, icpc…)
+  uploads/                 Imágenes y PDFs, por año y mes (como en WordPress)
+  assets/style.css         Todo el estilo del sitio
+  _includes/base.njk       Layout: header, menú, footer
+  _data/site.json          Nombre, email, menú y redes sociales
+  _data/redirects.json     URLs viejas que redirigen a las nuevas
+```
+
+La URL de cada página la define `permalink:` en su front matter, no el nombre del archivo.
+
+## Tareas comunes
+
+### Nueva edición del TAP o del TC (por ejemplo 2027)
+
+Las ediciones viejas no se actualizan: cada año es una copia que se edita.
+
+1. En `src/tap/2026.md` cambiá `permalink: "/tap/"` por `permalink: "/tap-2026/"`.
+2. Copiá `src/tap/2026.md` a `src/tap/2027.md`. Ahí poné `permalink: "/tap/"`, `anio: 2027`, el título nuevo y actualizá el contenido.
+3. Agregá la edición 2026 a `src/tap/ediciones-anteriores.md` si corresponde.
+4. Revisá los links que apuntaban a `/tap/` esperando la edición vieja.
+
+Lo mismo para el TC (`src/tc/`). Las fotos van en un álbum de Google Photos: `fotos: "https://photos.app.goo.gl/..."` en el front matter y `{% include "fotos.njk" %}` donde se quiera el botón.
+
+### Imágenes y PDFs
+
+Ponelos en `src/uploads/AAAA/MM/` y enlazalos con una ruta absoluta: `![](/uploads/2027/03/afiche.png)`. Achicá las fotos a 1600px de ancho como máximo antes de commitearlas (`sips -Z 1600 foto.jpg` en macOS).
+
+### Menú y footer
+
+Se editan en `src/_data/site.json`.
+
+## Convenciones
+
+- Contenido en Markdown. Para bloques con diseño se puede usar HTML con estas clases de `style.css`:
+  - `<div class="buttons center">` con `<a class="btn" href="…">` adentro: fila de botones.
+  - `<div class="cols">` con un `<div>` por columna: columnas que se apilan en el celular.
+  - `<section class="cover">` con un `<img class="cover-bg">` adentro: portada con foto de fondo.
+  - `<div class="gallery">`: grilla chica de imágenes (logos de sponsors).
+  - `class="center"`: centrar.
+- Dentro de un bloque HTML no dejes líneas en blanco: en Markdown, una línea en blanco cierra el bloque.
+- Los links internos van con ruta absoluta (`/tap/`), sin dominio. El build les agrega el prefijo cuando el sitio vive en una subcarpeta.
+- Si cambiás la URL de una página, agregá la vieja a `src/_data/redirects.json`.
+
+## Verificar antes de commitear
+
+```sh
+npm run build   # tiene que terminar sin errores
+npm start       # mirar las páginas tocadas en http://localhost:8080
+```

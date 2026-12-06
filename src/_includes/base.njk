@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{% if page.url == "/" %}{{ site.nombre }}{% else %}{{ title }} · {{ site.nombreCorto }}{% endif %}</title>
+	<meta name="description" content="{{ description or site.descripcion }}">
+	<link rel="icon" href="/favicon.png">
+	<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap header-inner">
+			<a class="brand" href="/">
+				<img src="/assets/logo.png" alt="" width="54" height="38">
+				<span>{{ site.nombre }}</span>
+			</a>
+			<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+			<label for="menu-toggle" class="menu-button" aria-hidden="true">☰</label>
+			<nav class="nav">
+				{%- for item in site.menu %}
+				{%- if item.submenu %}
+				<details class="submenu">
+					<summary>{{ item.texto }}</summary>
+					<div class="submenu-items">
+						{%- for sub in item.submenu %}
+						<a href="{{ sub.url }}">{{ sub.texto }}</a>
+						{%- endfor %}
+					</div>
+				</details>
+				{%- else %}
+				<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.texto }}</a>
+				{%- endif %}
+				{%- endfor %}
+			</nav>
+		</div>
+	</header>
+
+	<main class="wrap content">
+		{%- if not ocultarTitulo %}
+		<h1 class="page-title">{{ title }}</h1>
+		{%- endif %}
+		{{ content | safe }}
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap footer-inner">
+			<div>
+				<strong>{{ site.nombre }}</strong><br>
+				<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+			</div>
+			<nav>
+				{%- for red in site.redes %}
+				<a href="{{ red.url }}">{{ red.texto }}</a>
+				{%- endfor %}
+			</nav>
+		</div>
+	</footer>
+</body>
+</html>

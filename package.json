@@ -1,0 +1,13 @@
+{
+  "name": "icpc-aapc-web",
+  "private": true,
+  "type": "module",
+  "description": "Sitio de la Asociación Argentina de Programación Competitiva (aapc.org.ar)",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

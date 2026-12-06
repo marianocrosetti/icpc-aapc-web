@@ -1,0 +1,26 @@
+{
+  "nombre": "Asociación Argentina de Programación Competitiva",
+  "nombreCorto": "AAPC",
+  "descripcion": "Programación competitiva en Argentina: Torneo Argentino de Programación, Training Camp Argentina e ICPC.",
+  "url": "https://aapc.org.ar",
+  "email": "aapc.org.ar@gmail.com",
+  "menu": [
+    { "texto": "Torneo Argentino", "url": "/tap/" },
+    { "texto": "Training Camp", "url": "/tc/" },
+    { "texto": "ICPC", "url": "/icpc/" },
+    {
+      "texto": "Otros",
+      "submenu": [
+        { "texto": "Institucional", "url": "/institucional/" },
+        { "texto": "Socios", "url": "/socios/" },
+        { "texto": "OIA", "url": "https://oia.unsam.edu.ar/" },
+        { "texto": "Links útiles", "url": "/links-utiles/" }
+      ]
+    }
+  ],
+  "redes": [
+    { "texto": "Instagram", "url": "https://instagram.com/icpc.argentina" },
+    { "texto": "YouTube", "url": "https://youtube.com/@trainingcampargentina8088" },
+    { "texto": "LinkedIn", "url": "https://www.linkedin.com/company/106583868" }
+  ]
+}

@@ -1,0 +1,17 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}"
+layout: false
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>Redirigiendo…</title>
+<link rel="canonical" href="{{ r.to }}">
+<meta http-equiv="refresh" content="0; url={{ r.to | url }}">
+<p><a href="{{ r.to }}">Esta página se mudó.</a></p>
+</html>

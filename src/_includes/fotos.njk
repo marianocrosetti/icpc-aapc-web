@@ -1,0 +1,8 @@
+{#- Fotos: link al álbum de Google Photos, definido en el front matter de la página (fotos: "https://photos.app.goo.gl/..."). -#}
+<p class="center">
+{%- if fotos %}
+<a class="btn" href="{{ fotos }}">Ver las fotos en Google Photos</a>
+{%- else %}
+<em>Las fotos van a estar disponibles en Google Photos.</em>
+{%- endif %}
+</p>
