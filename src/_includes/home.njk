@@ -15,7 +15,7 @@ ancho: true
 
 <section class="section" id="camino">
 	<h2>{{ camino.titulo }}</h2>
-	<p class="lead">{{ camino.bajada }}</p>
+	{%- if camino.bajada %}<p class="lead">{{ camino.bajada }}</p>{% endif %}
 	<ol class="cards steps">
 		{%- for e in camino.etapas %}
 		<li>

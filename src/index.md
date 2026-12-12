@@ -5,7 +5,7 @@ layout: home.njk
 
 hero:
   titulo: "Programación competitiva en Argentina"
-  bajada: "Organizamos el Torneo Argentino de Programación y el Training Camp Argentina, y acompañamos a los equipos argentinos en el camino a la ICPC."
+  bajada: "La ICPC (International Collegiate Programming Contest) es la competencia de programación universitaria más grande, antigua y prestigiosa del mundo. Se compite en equipos de 3 y en Argentina arranca con el Torneo Argentino."
   imagen: "/uploads/2026/04/asociacion-argentina-de-programacion-competitiva.png"
   acciones:
     - { texto: "Sumate a la AAPC", url: "/asociate/" }
@@ -15,7 +15,6 @@ hero:
 
 camino:
   titulo: "El camino a la Final Mundial"
-  bajada: "La ICPC (International Collegiate Programming Contest) es la competencia de programación universitaria más grande, antigua y prestigiosa del mundo. Se compite en equipos de 3 y en Argentina arranca con el Torneo Argentino."
   etapas:
     - titulo: "Training Camp Argentina"
       fecha: "20 al 31 de julio de 2026"
