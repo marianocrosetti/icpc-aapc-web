@@ -9,7 +9,7 @@ hero:
   imagen: "/uploads/2026/04/asociacion-argentina-de-programacion-competitiva.png"
   acciones:
     - { texto: "Sumate a la AAPC", url: "/asociate/" }
-    - { texto: "Hacé sede del TAP en tu universidad", url: "mailto:aapc.org.ar@gmail.com?subject=Sede%20del%20Torneo%20Argentino%20de%20Programaci%C3%B3n" }
+    - { texto: "Llevá el TAP a tu universidad", url: "mailto:aapc.org.ar@gmail.com?subject=Sede%20del%20Torneo%20Argentino%20de%20Programaci%C3%B3n" }
 
 
 
