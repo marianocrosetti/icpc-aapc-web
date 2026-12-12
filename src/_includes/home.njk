@@ -13,29 +13,21 @@ ancho: true
 	<img class="hero-img" src="{{ hero.imagen }}" alt="">
 </section>
 
-<section class="section">
-	<div class="cards">
-		{%- for a in actividades %}
-		<a class="card" href="{{ a.url }}">
-			<img src="{{ a.imagen }}" alt="" loading="lazy">
-			<div class="card-body">
-				<h3>{{ a.titulo }}</h3>
-				<p>{{ a.texto }}</p>
-				<span class="card-more">Ver más →</span>
-			</div>
-		</a>
-		{%- endfor %}
-	</div>
-</section>
-
 <section class="section" id="camino">
 	<h2>{{ camino.titulo }}</h2>
 	<p class="lead">{{ camino.bajada }}</p>
-	<ol class="steps">
+	<ol class="cards steps">
 		{%- for e in camino.etapas %}
 		<li>
-			<a href="{{ e.url }}">{{ e.titulo }}</a>
-			<p>{{ e.texto }}</p>
+			<a class="card" href="{{ e.url }}">
+				<img src="{{ e.imagen }}" alt="" loading="lazy">
+				<div class="card-body">
+					<span class="step-num">{{ loop.index }}</span>
+					<h3>{{ e.titulo }}</h3>
+					<p>{{ e.texto }}</p>
+					<span class="card-more">Ver más →</span>
+				</div>
+			</a>
 		</li>
 		{%- endfor %}
 	</ol>

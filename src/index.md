@@ -11,19 +11,6 @@ hero:
     - { texto: "Torneo Argentino 2026", url: "/tap/" }
     - { texto: "Sumate a la AAPC", url: "/asociate/" }
 
-actividades:
-  - titulo: "Torneo Argentino de Programación"
-    texto: "La primera ronda de la ICPC en Argentina. Define al campeón argentino y los equipos que van a la Regional Latinoamericana."
-    imagen: "/uploads/2026/03/tap.jpg"
-    url: "/tap/"
-  - titulo: "Training Camp Argentina"
-    texto: "Dos semanas de entrenamiento intensivo en algoritmos y estructuras de datos, con equipos de toda Latinoamérica."
-    imagen: "/uploads/2026/04/1i9a1777-1.jpg"
-    url: "/tc/"
-  - titulo: "Regional Latinoamericana"
-    texto: "La etapa regional de la ICPC, que se compite en simultáneo en sedes de toda Latinoamérica, incluida Argentina."
-    imagen: "/uploads/2026/04/delegacion-1.jpg"
-    url: "/regional-latinoamericana/"
 
 calendario:
   titulo: "Calendario 2026"
@@ -36,19 +23,27 @@ calendario:
 
 camino:
   titulo: "El camino a la Final Mundial"
-  bajada: "La ICPC (International Collegiate Programming Contest) es la competencia de programación universitaria más grande, antigua y prestigiosa del mundo. Se compite en equipos de 3 y arranca con torneos nacionales."
+  bajada: "La ICPC (International Collegiate Programming Contest) es la competencia de programación universitaria más grande, antigua y prestigiosa del mundo. Se compite en equipos de 3 y en Argentina arranca con el Torneo Argentino."
   etapas:
     - titulo: "Torneo Argentino de Programación"
-      texto: "Los equipos compiten por el campeonato argentino y por la clasificación a la Regional."
+      texto: "La primera ronda de la ICPC en Argentina. Define al campeón argentino y los equipos que van a la Regional."
+      imagen: "/uploads/2026/03/tap.jpg"
       url: "/tap/"
+    - titulo: "Training Camp Argentina"
+      texto: "Dos semanas de entrenamiento intensivo en algoritmos y estructuras de datos, con equipos de toda Latinoamérica."
+      imagen: "/uploads/2026/04/1i9a1777-1.jpg"
+      url: "/tc/"
     - titulo: "Regional Latinoamericana"
-      texto: "Se compite en simultáneo en sedes de toda Latinoamérica. En la sede argentina participan también equipos de Uruguay y Paraguay."
+      texto: "Se compite en simultáneo en sedes de toda Latinoamérica. En la sede argentina participan también Uruguay y Paraguay."
+      imagen: "/uploads/2026/04/delegacion-1.jpg"
       url: "/regional-latinoamericana/"
     - titulo: "Copa Programadores de América"
       texto: "La final latinoamericana: corona al campeón de la región y clasifica a la Final Mundial."
+      imagen: "/uploads/2024/07/america.jpg"
       url: "https://icpc.global/"
     - titulo: "Final Mundial"
-      texto: "Cada año los mejores equipos del planeta compiten en el nivel más alto de la ICPC, en una ciudad distinta del mundo."
+      texto: "Los mejores equipos del planeta compiten en el nivel más alto de la ICPC, cada año en una ciudad distinta."
+      imagen: "/uploads/2024/07/wf.jpg"
       url: "https://icpc.global/"
 
 equipo:

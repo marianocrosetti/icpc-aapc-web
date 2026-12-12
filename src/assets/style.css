@@ -224,13 +224,14 @@ details[open] > summary { margin-bottom: 12px; }
 /* Home text sections: left aligned with the rest of the home, readable width. */
 .home-text > :not(.cols) { max-width: var(--prose); }
 
-/* Home: path to the World Finals (numbered steps) */
-.steps { list-style: none; counter-reset: step; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-.steps li { counter-increment: step; position: relative; padding: 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-soft); margin: 0; }
-.steps li::before { content: counter(step); display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--celeste); color: #fff; font-weight: 700; font-size: 15px; margin-bottom: 12px; }
-.steps a { display: block; font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; margin-bottom: 6px; }
-.steps a:hover { color: var(--celeste-dark); }
-.steps p { font-size: 15px; color: var(--muted); margin: 0; }
+/* Home: path to the World Finals. Each stage is a card with its number. */
+.steps { list-style: none; padding: 0; margin: 28px 0 0; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.steps li { margin: 0; display: flex; }
+.steps .card { width: 100%; }
+.steps .card-body { padding: 16px 16px 18px; }
+.steps h3 { font-size: 17px; }
+.steps p { font-size: 14px; }
+.step-num { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--celeste); color: #fff; font-weight: 700; font-size: 14px; margin: -32px 0 10px; position: relative; box-shadow: 0 0 0 4px #fff; }
 
 /* Home: board and team */
 .roles { list-style: none; padding: 0; margin: 0 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }

@@ -67,8 +67,7 @@ ocultarTitulo: true     # opcional: sin encabezado (páginas que arrancan con un
 La **home** (`src/index.md`) usa `layout: home.njk`. Casi todo se edita en su front matter:
 
 - `hero`: título, bajada, foto y dos botones.
-- `actividades`: las tres tarjetas.
-- `camino`: las etapas de la ICPC (TAP → Regional → Copa Programadores de América → Final Mundial).
+- `camino`: las etapas, de la primera a la Final Mundial (TAP, Training Camp, Regional, Copa Programadores de América, Final Mundial). Cada una es una tarjeta numerada con foto.
 - `calendario`: eventos del año con fecha.
 - `equipo`: comisión directiva y equipo de trabajo (nombre y foto).
 
