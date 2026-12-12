@@ -10,5 +10,25 @@
   {
     "from": "/centered-heading-with-contact-form/",
     "to": "/contacto/"
+  },
+  {
+    "from": "/icpc/",
+    "to": "/#camino"
+  },
+  {
+    "from": "/institucional/",
+    "to": "/#asociacion-argentina-de-programacion-competitiva"
+  },
+  {
+    "from": "/socios/",
+    "to": "/asociate/"
+  },
+  {
+    "from": "/sumate/",
+    "to": "/asociate/"
+  },
+  {
+    "from": "/rosario/",
+    "to": "/links-utiles/"
   }
 ]

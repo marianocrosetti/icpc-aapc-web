@@ -12,7 +12,9 @@ src/
   tap/resultados-AAAA.md   Resultados de cada año                            -> /resultados-tap-AAAA/
   tc/2026.md               Training Camp Argentina, edición actual           -> /tc/
   tc/2025.md, 2024.md      Ediciones anteriores                              -> /tc-2025/, /tc-2024/
-  *.md                     Páginas sueltas (institucional, socios, icpc…)
+  asociate.md              Cómo asociarse y pagar la cuota                   -> /asociate/
+  links-utiles.md          Comunidad, competencias y material para aprender  -> /links-utiles/
+  *.md                     Otras páginas sueltas (regional, contacto…)
   uploads/                 Imágenes y PDFs, por año y mes (como en WordPress)
   assets/style.css         Todo el estilo del sitio
   _includes/base.njk       Layout: header, menú, encabezado de página, footer
@@ -42,7 +44,7 @@ Ponelos en `src/uploads/AAAA/MM/` y enlazalos con una ruta absoluta: `![](/uploa
 
 ### Menú y footer
 
-Se editan en `src/_data/site.json`.
+Se editan en `src/_data/site.json`. El menú es plano, sin submenús. El ítem con `"destacado": true` se muestra como botón a la derecha (hoy, "Asociate") y en el celular queda visible al lado del ☰.
 
 ## Campos del front matter
 
@@ -62,7 +64,15 @@ auspicia:               # opcional: sponsor de la página, aparece a la derecha 
 ocultarTitulo: true     # opcional: sin encabezado (páginas que arrancan con una portada propia, como /tc/)
 ```
 
-La **home** (`src/index.md`) usa `layout: home.njk`: el hero, las tarjetas de actividades y el calendario se editan en su front matter (`hero`, `actividades`, `calendario`). El texto de abajo es el contenido Markdown.
+La **home** (`src/index.md`) usa `layout: home.njk`. Casi todo se edita en su front matter:
+
+- `hero`: título, bajada, foto y dos botones.
+- `actividades`: las tres tarjetas.
+- `camino`: las etapas de la ICPC (TAP → Regional → Copa Programadores de América → Final Mundial).
+- `calendario`: eventos del año con fecha.
+- `equipo`: comisión directiva y equipo de trabajo (nombre y foto).
+
+El contenido Markdown es el texto "¿Qué es la programación competitiva?" y la sección de la asociación (historia, objetivos, estatuto). Las viejas páginas `/icpc/` e `/institucional/` redirigen a estas secciones.
 
 ## Convenciones
 

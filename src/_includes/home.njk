@@ -3,6 +3,7 @@ layout: base.njk
 ocultarTitulo: true
 ancho: true
 ---
+{#- Home: every section comes from the front matter of src/index.md, except the Markdown text at the end. -#}
 <section class="hero">
 	<div class="hero-text">
 		<h1>{{ hero.titulo }}</h1>
@@ -27,6 +28,19 @@ ancho: true
 	</div>
 </section>
 
+<section class="section" id="camino">
+	<h2>{{ camino.titulo }}</h2>
+	<p class="lead">{{ camino.bajada }}</p>
+	<ol class="steps">
+		{%- for e in camino.etapas %}
+		<li>
+			<a href="{{ e.url }}">{{ e.titulo }}</a>
+			<p>{{ e.texto }}</p>
+		</li>
+		{%- endfor %}
+	</ol>
+</section>
+
 <section class="section">
 	<h2>{{ calendario.titulo }}</h2>
 	<ol class="agenda">
@@ -38,4 +52,19 @@ ancho: true
 
 <section class="section home-text">
 {{ content | safe }}
+</section>
+
+<section class="section" id="equipo">
+	<h3>{{ equipo.comision.titulo }}</h3>
+	<ul class="roles">
+		{%- for p in equipo.comision.personas %}
+		<li><span>{{ p.cargo }}</span>{{ p.nombre }}</li>
+		{%- endfor %}
+	</ul>
+	<h3>{{ equipo.trabajo.titulo }}</h3>
+	<ul class="people">
+		{%- for p in equipo.trabajo.personas %}
+		<li><img src="{{ p.foto }}" alt="" loading="lazy">{{ p.nombre }}</li>
+		{%- endfor %}
+	</ul>
 </section>

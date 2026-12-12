@@ -4,7 +4,7 @@ Cosas deseables que quedaron fuera de la v0.
 
 ## Contenido
 
-- [ ] **Formularios.** El sitio de WordPress tenía un formulario de contacto de Jetpack (`/contacto/`) que no se migró. Reemplazarlo por un Google Form o un servicio como Formspree. Revisar también `/sumate/` y `/socios/`.
+- [ ] **Formularios.** El sitio de WordPress tenía un formulario de contacto de Jetpack (`/contacto/`) que no se migró. Reemplazarlo por un Google Form o un servicio como Formspree. `/socios/` y `/sumate/` ahora son `/asociate/`, que usa un Google Form.
 - [ ] **Fotos en Google Photos.** Las galerías se reemplazaron por un link a un álbum. Falta crear los álbumes y poner el link en el front matter (`fotos: "https://photos.app.goo.gl/..."`) de:
   - `src/tap/fotos-2025.md`
   - `src/regional-latinoamericana.md`
