@@ -39,16 +39,12 @@ ancho: true
 </section>
 
 <section class="section" id="equipo">
-	<h3>{{ equipo.comision.titulo }}</h3>
-	<ul class="roles">
-		{%- for p in equipo.comision.personas %}
-		<li><span>{{ p.cargo }}</span>{{ p.nombre }}</li>
-		{%- endfor %}
-	</ul>
-	<h3>{{ equipo.trabajo.titulo }}</h3>
+	{%- for grupo in equipo %}
+	<h3>{{ grupo.titulo }}</h3>
 	<ul class="people">
-		{%- for p in equipo.trabajo.personas %}
-		<li><img src="{{ p.foto }}" alt="" loading="lazy">{{ p.nombre }}</li>
+		{%- for p in grupo.personas %}
+		<li><img src="{{ p.foto }}" alt="" loading="lazy">{{ p.nombre }}{% if p.cargo %}<span>{{ p.cargo }}</span>{% endif %}</li>
 		{%- endfor %}
 	</ul>
+	{%- endfor %}
 </section>
