@@ -8,8 +8,8 @@ hero:
   bajada: "Organizamos el Torneo Argentino de Programación y el Training Camp Argentina, y acompañamos a los equipos argentinos en el camino a la ICPC."
   imagen: "/uploads/2026/04/asociacion-argentina-de-programacion-competitiva.png"
   acciones:
-    - { texto: "Torneo Argentino 2026", url: "/tap/" }
     - { texto: "Sumate a la AAPC", url: "/asociate/" }
+    - { texto: "Hacé sede del TAP en tu universidad", url: "mailto:aapc.org.ar@gmail.com?subject=Sede%20del%20Torneo%20Argentino%20de%20Programaci%C3%B3n" }
 
 
 
