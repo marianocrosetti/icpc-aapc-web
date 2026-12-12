@@ -12,36 +12,33 @@ hero:
     - { texto: "Sumate a la AAPC", url: "/asociate/" }
 
 
-calendario:
-  titulo: "Calendario 2026"
-  eventos:
-    - { nombre: "Copa Programadores de América", url: "https://latam2026.icpc.cl/", fecha: "3 al 8 de marzo" }
-    - { nombre: "Training Camp Argentina", url: "/tc/", fecha: "20 al 31 de julio" }
-    - { nombre: "Torneo Argentino de Programación", url: "/tap/", fecha: "29 de agosto" }
-    - { nombre: "Regional Latinoamericana ICPC", url: "/regional-latinoamericana/", fecha: "7 de noviembre" }
-    - { nombre: "Final Mundial ICPC (Dubái)", url: "https://icpc.global/", fecha: "Pospuesta a 2027" }
 
 camino:
   titulo: "El camino a la Final Mundial"
   bajada: "La ICPC (International Collegiate Programming Contest) es la competencia de programación universitaria más grande, antigua y prestigiosa del mundo. Se compite en equipos de 3 y en Argentina arranca con el Torneo Argentino."
   etapas:
     - titulo: "Torneo Argentino de Programación"
+      fecha: "29 de agosto de 2026"
       texto: "La primera ronda de la ICPC en Argentina. Define al campeón argentino y los equipos que van a la Regional."
       imagen: "/uploads/2026/03/tap.jpg"
       url: "/tap/"
     - titulo: "Training Camp Argentina"
+      fecha: "20 al 31 de julio de 2026"
       texto: "Dos semanas de entrenamiento intensivo en algoritmos y estructuras de datos, con equipos de toda Latinoamérica."
       imagen: "/uploads/2026/04/1i9a1777-1.jpg"
       url: "/tc/"
     - titulo: "Regional Latinoamericana"
+      fecha: "7 de noviembre de 2026"
       texto: "Se compite en simultáneo en sedes de toda Latinoamérica. En la sede argentina participan también Uruguay y Paraguay."
       imagen: "/uploads/2026/04/delegacion-1.jpg"
       url: "/regional-latinoamericana/"
     - titulo: "Copa Programadores de América"
+      fecha: "3 al 8 de marzo de 2026"
       texto: "La final latinoamericana: corona al campeón de la región y clasifica a la Final Mundial."
       imagen: "/uploads/2024/07/america.jpg"
-      url: "https://icpc.global/"
+      url: "https://latam2026.icpc.cl/"
     - titulo: "Final Mundial"
+      fecha: "Dubái, pospuesta a 2027"
       texto: "Los mejores equipos del planeta compiten en el nivel más alto de la ICPC, cada año en una ciudad distinta."
       imagen: "/uploads/2024/07/wf.jpg"
       url: "https://icpc.global/"

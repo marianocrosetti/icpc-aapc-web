@@ -23,21 +23,13 @@ ancho: true
 				<img src="{{ e.imagen }}" alt="" loading="lazy">
 				<div class="card-body">
 					<span class="step-num">{{ loop.index }}</span>
+					{%- if e.fecha %}<span class="step-date">{{ e.fecha }}</span>{% endif %}
 					<h3>{{ e.titulo }}</h3>
 					<p>{{ e.texto }}</p>
 					<span class="card-more">Ver más →</span>
 				</div>
 			</a>
 		</li>
-		{%- endfor %}
-	</ol>
-</section>
-
-<section class="section">
-	<h2>{{ calendario.titulo }}</h2>
-	<ol class="agenda">
-		{%- for e in calendario.eventos %}
-		<li><a href="{{ e.url }}">{{ e.nombre }}</a><span>{{ e.fecha }}</span></li>
 		{%- endfor %}
 	</ol>
 </section>

@@ -67,8 +67,7 @@ ocultarTitulo: true     # opcional: sin encabezado (páginas que arrancan con un
 La **home** (`src/index.md`) usa `layout: home.njk`. Casi todo se edita en su front matter:
 
 - `hero`: título, bajada, foto y dos botones.
-- `camino`: las etapas, de la primera a la Final Mundial (TAP, Training Camp, Regional, Copa Programadores de América, Final Mundial). Cada una es una tarjeta numerada con foto.
-- `calendario`: eventos del año con fecha.
+- `camino`: las etapas, de la primera a la Final Mundial (TAP, Training Camp, Regional, Copa Programadores de América, Final Mundial). Cada una es una tarjeta numerada con foto y la fecha del año (`fecha`), que hace de calendario: actualizala cada temporada.
 - `equipo`: comisión directiva y equipo de trabajo (nombre y foto).
 
 El contenido Markdown es el texto "¿Qué es la programación competitiva?" y la sección de la asociación (historia, objetivos, estatuto). Las viejas páginas `/icpc/` e `/institucional/` redirigen a estas secciones.
