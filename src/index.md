@@ -73,6 +73,12 @@ equipo:
 
 <h2 id="asociacion-argentina-de-programacion-competitiva">¿Qué es la Asociación Argentina de Programación Competitiva (AAPC)?</h2>
 
-Somos una asociación civil sin fines de lucro, fundada en 2023 por ex competidores. Organizamos el Training Camp Argentina (desde 2010) y el Torneo Argentino de Programación (desde 2011), y apoyamos a los equipos argentinos que compiten afuera.
+Es una asociación civil sin fines de lucro, fundada en 2023 con el objetivo de unir esfuerzos para impulsar todas las actividades relacionadas con la programación competitiva en Argentina.
+
+La AAPC formalizó el trabajo que organizadores (ex competidores, docentes, investigadores e integrantes de comités de olimpíadas internacionales) vienen haciendo desde hace décadas:
+
+- Desde 1998 el país participa en las competencias ICPC.
+- Desde 2010 organizamos el Training Camp Argentina: un entrenamiento intensivo de prestigio internacional que se hace en universidades de todo el país.
+- Desde 2011 organizamos el Torneo Argentino de Programación: la primera ronda clasificatoria en la serie de competencias ICPC.
 
 [Estatuto](/uploads/2026/04/estatuto-aapc-asoc-civil-2025.pdf) · [Asociate](/asociate/)
