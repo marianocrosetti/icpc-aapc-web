@@ -15,7 +15,8 @@ src/
   *.md                     Páginas sueltas (institucional, socios, icpc…)
   uploads/                 Imágenes y PDFs, por año y mes (como en WordPress)
   assets/style.css         Todo el estilo del sitio
-  _includes/base.njk       Layout: header, menú, footer
+  _includes/base.njk       Layout: header, menú, encabezado de página, footer
+  _includes/home.njk       Layout de la home
   _data/site.json          Nombre, email, menú y redes sociales
   _data/redirects.json     URLs viejas que redirigen a las nuevas
 ```
@@ -43,7 +44,30 @@ Ponelos en `src/uploads/AAAA/MM/` y enlazalos con una ruta absoluta: `![](/uploa
 
 Se editan en `src/_data/site.json`.
 
+## Campos del front matter
+
+Cada página arranca con un encabezado que arma el template (`src/_includes/base.njk`) a partir del front matter. Así todas las páginas se ven igual y no hace falta HTML para eso:
+
+```yaml
+title: "Torneo Argentino de Programación 2026"   # título grande del encabezado
+serie: "tap"            # opcional: "tap" o "tc". Muestra arriba del título el nombre de la serie, con link a la edición actual
+bajada: "…"             # opcional: una frase debajo del título
+acciones:               # opcional: botones del encabezado. El primero es el principal, el resto secundarios
+  - { texto: "Resultados", url: "/resultados-tap-2026/" }
+  - { texto: "Juez online", url: "https://codeforces.com/gym/106682" }
+auspicia:               # opcional: sponsor de la página, aparece a la derecha del encabezado
+  texto: "Auspicia"
+  nombre: "Huawei"
+  logo: "/uploads/2026/09/image-1.png"
+ocultarTitulo: true     # opcional: sin encabezado (páginas que arrancan con una portada propia, como /tc/)
+```
+
+La **home** (`src/index.md`) usa `layout: home.njk`: el hero, las tarjetas de actividades y el calendario se editan en su front matter (`hero`, `actividades`, `calendario`). El texto de abajo es el contenido Markdown.
+
 ## Convenciones
+
+- Nada de estilos por página: todo sale de `src/assets/style.css`. Si algo nuevo hace falta en varias páginas, se agrega como clase o como campo del template, no como `style=""`.
+- Botones: preferí `acciones` en el front matter. En el contenido, una fila de botones lleva un solo botón principal (el primero); los demás se ven como secundarios automáticamente.
 
 - Contenido en Markdown. Para bloques con diseño se puede usar HTML con estas clases de `style.css`:
   - `<div class="buttons center">` con `<a class="btn" href="…">` adentro: fila de botones.

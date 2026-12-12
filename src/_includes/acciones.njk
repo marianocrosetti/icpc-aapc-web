@@ -1,0 +1,8 @@
+{#- Fila de botones: el primero es el principal, el resto secundarios. Recibe `acciones` (lista de {texto, url}). -#}
+{%- if acciones and acciones.length %}
+<div class="buttons">
+	{%- for a in acciones %}
+	<a class="btn{% if not loop.first %} btn-secondary{% endif %}" href="{{ a.url }}">{{ a.texto }}</a>
+	{%- endfor %}
+</div>
+{%- endif %}

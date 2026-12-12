@@ -36,10 +36,25 @@
 		</div>
 	</header>
 
-	<main class="wrap content">
-		{%- if not ocultarTitulo %}
-		<h1 class="page-title">{{ title }}</h1>
-		{%- endif %}
+	{%- if not ocultarTitulo %}
+	<div class="page-head">
+		<div class="wrap">
+			{%- if serie and site.series[serie] %}
+			<a class="eyebrow" href="{{ site.series[serie].url }}">{{ site.series[serie].nombre }}</a>
+			{%- endif %}
+			<h1>{{ title }}</h1>
+			{%- if bajada %}<p class="lead">{{ bajada }}</p>{% endif %}
+			{% include "acciones.njk" %}
+			{%- if auspicia %}
+			<div class="sponsor">
+				<span>{{ auspicia.texto }}</span>
+				<img src="{{ auspicia.logo }}" alt="{{ auspicia.nombre }}">
+			</div>
+			{%- endif %}
+		</div>
+	</div>
+	{%- endif %}
+	<main class="wrap content{% if not ancho %} prose{% endif %}">
 		{{ content | safe }}
 	</main>
 

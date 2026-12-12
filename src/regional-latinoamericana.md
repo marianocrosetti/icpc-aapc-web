@@ -1,14 +1,11 @@
 ---
 title: "Regional Latinoamericana"
 permalink: "/regional-latinoamericana/"
+auspicia:
+  texto: "Auspicia la sede Santa Fe 2026"
+  nombre: "Huawei"
+  logo: "/uploads/2026/09/image-1.png"
 ---
-
-<p class="center"><strong>Auspicia Final Regional ICPC Sudamérica Sur – Sede Santa Fe 2026</strong></p>
-
-<div class="center">
-<figure class="center"><img alt="" loading="lazy" src="/uploads/2026/09/image-1.png" width="225"/></figure>
-</div>
-
 **Novedades**
 
 - Ya están las [reglas de clasificación](/uploads/2026/09/2026-2027-icpc-latin-america-promotion-rules-1.pdf) a la PDA 2026  

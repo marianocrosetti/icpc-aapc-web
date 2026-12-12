@@ -5,22 +5,62 @@
   "url": "https://aapc.org.ar",
   "email": "aapc.org.ar@gmail.com",
   "menu": [
-    { "texto": "Torneo Argentino", "url": "/tap/" },
-    { "texto": "Training Camp", "url": "/tc/" },
-    { "texto": "ICPC", "url": "/icpc/" },
+    {
+      "texto": "Torneo Argentino",
+      "url": "/tap/"
+    },
+    {
+      "texto": "Training Camp",
+      "url": "/tc/"
+    },
+    {
+      "texto": "ICPC",
+      "url": "/icpc/"
+    },
     {
       "texto": "Otros",
       "submenu": [
-        { "texto": "Institucional", "url": "/institucional/" },
-        { "texto": "Socios", "url": "/socios/" },
-        { "texto": "OIA", "url": "https://oia.unsam.edu.ar/" },
-        { "texto": "Links útiles", "url": "/links-utiles/" }
+        {
+          "texto": "Institucional",
+          "url": "/institucional/"
+        },
+        {
+          "texto": "Socios",
+          "url": "/socios/"
+        },
+        {
+          "texto": "OIA",
+          "url": "https://oia.unsam.edu.ar/"
+        },
+        {
+          "texto": "Links útiles",
+          "url": "/links-utiles/"
+        }
       ]
     }
   ],
   "redes": [
-    { "texto": "Instagram", "url": "https://instagram.com/icpc.argentina" },
-    { "texto": "YouTube", "url": "https://youtube.com/@trainingcampargentina8088" },
-    { "texto": "LinkedIn", "url": "https://www.linkedin.com/company/106583868" }
-  ]
+    {
+      "texto": "Instagram",
+      "url": "https://instagram.com/icpc.argentina"
+    },
+    {
+      "texto": "YouTube",
+      "url": "https://youtube.com/@trainingcampargentina8088"
+    },
+    {
+      "texto": "LinkedIn",
+      "url": "https://www.linkedin.com/company/106583868"
+    }
+  ],
+  "series": {
+    "tap": {
+      "nombre": "Torneo Argentino de Programación",
+      "url": "/tap/"
+    },
+    "tc": {
+      "nombre": "Training Camp Argentina",
+      "url": "/tc/"
+    }
+  }
 }

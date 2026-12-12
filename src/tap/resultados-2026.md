@@ -3,13 +3,12 @@ title: "Resultados del Torneo Argentino de Programación 2026"
 permalink: "/resultados-tap-2026/"
 serie: "tap"
 anio: 2026
+auspicia:
+  texto: "Auspició"
+  nombre: "Huawei"
+  logo: "/uploads/2026/09/image.png"
 ---
-
 ¡Felicitaciones a todos los participantes!
-
-<p class="center"><strong>Ha auspiciado</strong></p>
-
-<figure class="center"><img alt="" loading="lazy" src="/uploads/2026/09/image.png" width="227"/></figure>
 
 <table>
 <thead>
